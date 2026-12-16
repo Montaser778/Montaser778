@@ -32,9 +32,9 @@ Data preprocessing, machine learning and deep learning projects, plus focused re
 
 ## 🛠️ Stack
 
-**AI/ML:** Python · LangGraph · scikit-learn · RAG pipelines · LLM evaluation
-**Voice & real-time:** Pipecat · WebRTC · Groq STT · Cartesia TTS · VAD
-**Backend:** FastAPI · PostgreSQL · SQLAlchemy · Docker · AWS (ECR/EC2)
+**AI/ML:** Python · LangGraph · scikit-learn · RAG pipelines · LLM evaluation  
+**Voice & real-time:** Pipecat · WebRTC · Groq STT · Cartesia TTS · VAD  
+**Backend:** FastAPI · PostgreSQL · SQLAlchemy · Docker · AWS (ECR/EC2)  
 **Frontend:** Vanilla JS · Three.js · bilingual EN/AR, RTL-aware interfaces
 
 ---
