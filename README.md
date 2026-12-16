@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/hero-banner.gif" alt="Animated banner: Montaser Hussam, AI/ML Engineer, real-time voice AI and multi-agent systems" width="100%" />
+</p>
+
 # Montaser Hussam
 
 **AI/ML Engineer · Real-time voice AI · Multi-agent systems**
@@ -76,3 +80,11 @@ Diagram: WebRTC receives audio, Groq transcribes it, an LLM responds, and Cartes
 ## Current focus
 
 I’m building Muhawir and learning more about agent evaluation and LLM observability. I’m open to collaborating on open-source voice AI and agent projects.
+
+## Contribution activity
+
+<p align="center">
+  <img src="assets/contribution-wave.gif" alt="Decorative animation of a green contribution-style grid with a slow light wave" width="100%" />
+</p>
+
+<sub>Decorative artwork. The live record of my work is GitHub's own contribution graph below.</sub>
