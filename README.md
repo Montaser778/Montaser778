@@ -1,23 +1,28 @@
-# Montaser Hussam
+<div align="center">
+  <img src="assets/gold-signal-header.gif" width="900" alt="Montaser Hussam | Signal Lab | Voice systems and applied ML">
+  <img src="assets/gold-signal-typing.gif" width="900" alt="Real-time voice AI, applied machine learning, and AI / ML engineering">
+</div>
 
-**AI/ML ENGINEERING**
-
-Real-time voice agents. Applied ML. Systems that connect the two.
-
-![Illustrated audio waveform with an advancing signal marker](assets/signal-lab-signal.gif)
-
-[01 / Pipeline](#inside-a-voice-agent) · [02 / Projects](#from-idea-to-code) · [03 / Stack](#stack-with-receipts) · [Profile repo](https://github.com/Montaser778/Montaser778)
+**AI/ML engineering · Real-time voice agents · Applied ML**
 
 [Engineering portfolio](https://eng7montaser.tech/) · [LinkedIn](https://www.linkedin.com/in/programmer-montaser)
 
-## Inside a voice agent
+[About](#about) · [Projects](#featured-projects) · [Stack](#tech-stack)
 
-Muhawir turns a live interview into a scored report. The voice reply doesn't wait for the scorer.
+---
 
-![Voice pipeline: RTC, VAD, speech to text, language model, and text to speech, with scoring on a separate branch](assets/signal-lab-pipeline.gif)
+## About
+
+I build real-time voice agents and applied ML projects. My public work spans interview agents, phishing detection, AI-powered web apps, and data science notebooks.
+
+### Inside Muhawir
+
+Muhawir turns a live interview into a scored report. The voice reply does not wait for the scorer.
+
+![WebRTC audio is transcribed, answered and spoken back while scoring runs separately](assets/signal-lab-pipeline.gif)
 
 <details>
-<summary>Unfold the pipeline</summary>
+<summary>Unfold the voice pipeline</summary>
 
 1. **Audio in.** WebRTC carries two-way audio between the browser and the voice agent.
 2. **Detect turn.** Voice activity detection marks when the speaker stops, so the agent can take its turn.
@@ -28,11 +33,13 @@ Muhawir turns a live interview into a scored report. The voice reply doesn't wai
 
 </details>
 
-## From idea to code
+---
+
+## Featured projects
 
 ### Muhawir
 
-**REAL-TIME VOICE**
+`REAL-TIME VOICE`
 
 An adaptive voice interviewer with a scored report at the end of the call.
 
@@ -47,7 +54,7 @@ A WebRTC audio loop feeds the transcription, model and speech stages. Scoring ru
 
 ### Network Security ML
 
-**APPLIED ML**
+`APPLIED ML`
 
 An end-to-end phishing detection project, from data pipeline to API.
 
@@ -62,7 +69,7 @@ The repository lists scikit-learn, MLflow, MongoDB and FastAPI, and documents Do
 
 ### AI Engineering Portfolio
 
-**FULL-STACK WEB**
+`FULL-STACK WEB`
 
 An English and Arabic portfolio with an AI chat widget and a FastAPI backend.
 
@@ -77,7 +84,7 @@ The front end uses vanilla JavaScript and Three.js; the backend uses PostgreSQL 
 
 ### AI & Data Science
 
-**NOTEBOOKS**
+`NOTEBOOKS`
 
 A notebook collection for preprocessing, visualization, classification and regression.
 
@@ -90,12 +97,14 @@ Public experiments use Python, Jupyter, pandas, NumPy, scikit-learn, Matplotlib 
 
 [View AI & Data Science source](https://github.com/Montaser778/AI_DS-Projects)
 
-## Stack, with receipts
+---
 
-Languages, libraries and tools shown by public projects, manifests and notebooks.
+## Tech stack
+
+Languages, libraries and tools shown in my public projects.
 
 <details open>
-<summary>Languages & formats (9)</summary>
+<summary>Languages &amp; formats (9)</summary>
 
 `Python` · `JavaScript` · `PHP` · `SQL / PL/pgSQL` · `Shell` · `HTML` · `CSS` · `Blade templates` · `Jupyter Notebooks`
 
@@ -104,7 +113,7 @@ Languages, libraries and tools shown by public projects, manifests and notebooks
 </details>
 
 <details>
-<summary>Voice & audio (12)</summary>
+<summary>Voice &amp; audio (12)</summary>
 
 `Pipecat` · `WebRTC` · `Groq` · `Cartesia` · `Whisper` · `Silero VAD` · `Daily` · `Pipecat Cloud` · `Librosa` · `SciPy` · `SoundFile` · `noisereduce`
 
@@ -113,7 +122,7 @@ Languages, libraries and tools shown by public projects, manifests and notebooks
 </details>
 
 <details>
-<summary>Machine learning & LLMs (14)</summary>
+<summary>Machine learning &amp; LLMs (14)</summary>
 
 `scikit-learn` · `PyTorch` · `TensorFlow / Keras` · `Hugging Face Transformers` · `Hugging Face Datasets` · `PEFT` · `TRL` · `Accelerate` · `OpenAI API` · `pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `NLTK`
 
@@ -122,7 +131,7 @@ Languages, libraries and tools shown by public projects, manifests and notebooks
 </details>
 
 <details>
-<summary>Frontend & apps (9)</summary>
+<summary>Frontend &amp; apps (9)</summary>
 
 `Three.js` · `React` · `Vue` · `Inertia.js` · `Tailwind CSS` · `Bootstrap` · `Vite` · `Streamlit` · `Gradio`
 
@@ -131,7 +140,7 @@ Languages, libraries and tools shown by public projects, manifests and notebooks
 </details>
 
 <details>
-<summary>Backend, data & deploy (16)</summary>
+<summary>Backend, data &amp; deploy (16)</summary>
 
 `FastAPI` · `Flask` · `Laravel` · `Pydantic` · `Uvicorn` · `SQLAlchemy` · `PostgreSQL` · `Neon` · `Supabase` · `MongoDB` · `Docker` · `MLflow` · `DagsHub` · `AWS ECR / EC2` · `Render` · `GitHub Pages`
 
@@ -139,8 +148,10 @@ Languages, libraries and tools shown by public projects, manifests and notebooks
 
 </details>
 
-## Contribution activity
+---
 
-![Decorative green signal matrix, not contribution data](assets/signal-lab-matrix.gif)
+## Focus
 
-<sub>Signal artwork only. GitHub's real contribution graph stays separate and unchanged.</sub>
+`Real-time voice agents` · `Applied machine learning` · `LLM applications`
+
+GitHub's own contribution graph and activity are displayed separately on the profile.
