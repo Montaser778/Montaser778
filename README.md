@@ -10,22 +10,22 @@ I design and ship end-to-end AI systems: WebRTC voice agents, LangGraph multi-ag
 
 ## 🚀 Featured work
 
-**[Muhawir · real-time voice interview agent](https://github.com/Montaser778/muhawir)** · Python · Pipecat · WebRTC
+**[Muhawir · real-time voice interview agent](https://github.com/Montaser778/muhawir)** · Python · Pipecat · WebRTC  
 Conducts adaptive voice interviews and returns a scored, per-dimension report at the end of each call.
 - Pipecat 1.6 pipeline: VAD → Groq STT → LLM → Cartesia TTS
 - Latency target: under 800 ms from silence to reply, measured per turn
 - Scoring runs outside the audio path, so nothing between STT and TTS adds latency
 
-**[AI engineer portfolio platform](https://github.com/Montaser778/ai-engineer-portfolio)** · JavaScript · FastAPI · Three.js
+**[AI engineer portfolio platform](https://github.com/Montaser778/ai-engineer-portfolio)** · JavaScript · FastAPI · Three.js  
 Live at [eng7montaser.tech](https://eng7montaser.tech), a 29-page bilingual (EN/AR, RTL-aware) site with a FastAPI service behind it.
 - Vanilla HTML/CSS/JS front end with no build step; Three.js particle field and a custom neural-network canvas
 - Groq-backed AI chat widget and a private admin dashboard with role-based access
 - Neon Postgres + SQLAlchemy backend, with content managed through the GitHub Contents API
 
-**[End-to-end network security ML](https://github.com/Montaser778/End-to-End-Network-Security-ML)** · Python · Docker · AWS
+**[End-to-end network security ML](https://github.com/Montaser778/End-to-End-Network-Security-ML)** · Python · Docker · AWS  
 Phishing-detection pipeline taken from data to deployment setup: packaged with Docker, with GitHub Actions secrets for CI and AWS ECR/EC2.
 
-**[AI & data science collection](https://github.com/Montaser778/AI_DS-Projects)** · Jupyter · scikit-learn
+**[AI & data science collection](https://github.com/Montaser778/AI_DS-Projects)** · Jupyter · scikit-learn  
 Data preprocessing, machine learning and deep learning projects, plus focused repos for NLP sentiment analysis, CNN image classification, spam detection, and an LLM medical chatbot.
 
 ---
