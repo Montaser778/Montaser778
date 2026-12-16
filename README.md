@@ -1,50 +1,78 @@
-# Hi, I'm Montaser Hussam 👋
+# Montaser Hussam
 
-**AI/ML Engineer · real-time voice AI · multi-agent systems · production LLM pipelines**
+**AI/ML Engineer · Real-time voice AI · Multi-agent systems**
 
-I design and ship end-to-end AI systems: WebRTC voice agents, LangGraph multi-agent workflows, and FastAPI backends. BSc in Applied Information Technology. Based in Palestine, open to remote international work.
+I build WebRTC voice agents, LangGraph workflows, and FastAPI backends. Based in Palestine and open to remote international work.
 
-🌐 [eng7montaser.tech](https://eng7montaser.tech) · 💼 [LinkedIn](https://www.linkedin.com/in/programmer-montaser)
+[Visit my engineering portfolio](https://eng7montaser.tech/) · [Connect with me on LinkedIn](https://www.linkedin.com/in/programmer-montaser)
 
----
+## Selected work
 
-## 🚀 Featured work
+### Muhawir
 
-**[Muhawir · real-time voice interview agent](https://github.com/Montaser778/muhawir)** · Python · Pipecat · WebRTC  
-Conducts adaptive voice interviews and returns a scored, per-dimension report at the end of each call.
-- Pipecat 1.6 pipeline: VAD → Groq STT → LLM → Cartesia TTS
-- Latency target: under 800 ms from silence to reply, measured per turn
-- Scoring runs outside the audio path, so nothing between STT and TTS adds latency
+**Real-time voice AI.** An adaptive voice interviewer that returns a scored report at the end of the call.
 
-**[AI engineer portfolio platform](https://github.com/Montaser778/ai-engineer-portfolio)** · JavaScript · FastAPI · Three.js  
-Live at [eng7montaser.tech](https://eng7montaser.tech), a 29-page bilingual (EN/AR, RTL-aware) site with a FastAPI service behind it.
-- Vanilla HTML/CSS/JS front end with no build step; Three.js particle field and a custom neural-network canvas
-- Groq-backed AI chat widget and a private admin dashboard with role-based access
-- Neon Postgres + SQLAlchemy backend, with content managed through the GitHub Contents API
+[Read the Muhawir source and architecture](https://github.com/Montaser778/muhawir)
 
-**[End-to-end network security ML](https://github.com/Montaser778/End-to-End-Network-Security-ML)** · Python · Docker · AWS  
-Phishing-detection pipeline taken from data to deployment setup: packaged with Docker, with GitHub Actions secrets for CI and AWS ECR/EC2.
+<details>
+<summary>How the voice pipeline works</summary>
 
-**[AI & data science collection](https://github.com/Montaser778/AI_DS-Projects)** · Jupyter · scikit-learn  
-Data preprocessing, machine learning and deep learning projects, plus focused repos for NLP sentiment analysis, CNN image classification, spam detection, and an LLM medical chatbot.
+- Pipecat and WebRTC handle the live call. Groq transcribes speech, an LLM generates the next question, and Cartesia speaks it.
+- The repository sets a response latency target of under 800 ms from silence to first audio. Scoring runs outside the live audio path.
 
----
+[Play the short voice pipeline animation](assets/muhawir-pipeline.gif)
 
-## 🛠️ Stack
+Diagram: WebRTC receives audio, Groq transcribes it, an LLM responds, and Cartesia synthesizes speech. Scoring runs separately.
 
-**AI/ML:** Python · LangGraph · scikit-learn · RAG pipelines · LLM evaluation  
-**Voice & real-time:** Pipecat · WebRTC · Groq STT · Cartesia TTS · VAD  
-**Backend:** FastAPI · PostgreSQL · SQLAlchemy · Docker · AWS (ECR/EC2)  
-**Frontend:** Vanilla JS · Three.js · bilingual EN/AR, RTL-aware interfaces
+</details>
 
----
+### AI Engineering Portfolio
 
-## 📌 Currently
+**Full-stack development.** A bilingual English and Arabic portfolio with an AI chat widget and a FastAPI backend.
 
-- 🔭 Building **Muhawir**, a bilingual real-time AI voice interview platform
-- 🌱 Going deeper on agentic AI evaluation and LLM observability
-- 🤝 Open to collaboration on open-source voice AI and agent projects
+[Open the live portfolio](https://eng7montaser.tech/) · [Browse the portfolio source code](https://github.com/Montaser778/ai-engineer-portfolio)
 
----
+<details>
+<summary>What powers the portfolio</summary>
 
-⚡ *I shipped a full real-time voice AI platform from Gaza, through rolling blackouts.*
+- The front end uses vanilla JavaScript and Three.js with no build step. It supports right-to-left layout.
+- The backend uses FastAPI, PostgreSQL and SQLAlchemy; a role-based dashboard manages site content.
+
+</details>
+
+### Network Security ML
+
+**Applied machine learning.** A machine learning project for phishing detection.
+
+[Browse the phishing detection repository](https://github.com/Montaser778/End-to-End-Network-Security-ML)
+
+<details>
+<summary>See the packaging and deployment setup</summary>
+
+- The repository documents a Docker and AWS ECR/EC2 setup.
+
+</details>
+
+### AI & Data Science
+
+**Experiments and notebooks.** A collection of data preprocessing, machine learning, and deep learning projects.
+
+[Explore the AI and data science notebooks](https://github.com/Montaser778/AI_DS-Projects)
+
+<details>
+<summary>See what the collection covers</summary>
+
+- The broader public notebook work includes sentiment analysis, image classification, and spam detection.
+
+</details>
+
+## Technical stack
+
+- **AI/ML:** Python · LangGraph · scikit-learn
+- **Voice:** Pipecat · WebRTC · Groq · Cartesia
+- **Backend:** FastAPI · PostgreSQL · Docker
+- **Frontend:** JavaScript · Three.js · English and Arabic interfaces
+
+## Current focus
+
+I’m building Muhawir and learning more about agent evaluation and LLM observability. I’m open to collaborating on open-source voice AI and agent projects.
