@@ -1,90 +1,146 @@
-<p align="center">
-  <img src="assets/hero-banner.gif" alt="Animated banner: Montaser Hussam, AI/ML Engineer, real-time voice AI and multi-agent systems" width="100%" />
-</p>
-
 # Montaser Hussam
 
-**AI/ML Engineer · Real-time voice AI · Multi-agent systems**
+**AI/ML ENGINEERING**
 
-I build WebRTC voice agents, LangGraph workflows, and FastAPI backends. Based in Palestine and open to remote international work.
+Real-time voice agents. Applied ML. Systems that connect the two.
 
-[Visit my engineering portfolio](https://eng7montaser.tech/) · [Connect with me on LinkedIn](https://www.linkedin.com/in/programmer-montaser)
+![Illustrated audio waveform with an advancing signal marker](assets/signal-lab-signal.gif)
 
-## Selected work
+[01 / Pipeline](#inside-a-voice-agent) · [02 / Projects](#from-idea-to-code) · [03 / Stack](#stack-with-receipts) · [Profile repo](https://github.com/Montaser778/Montaser778)
+
+[Engineering portfolio](https://eng7montaser.tech/) · [LinkedIn](https://www.linkedin.com/in/programmer-montaser)
+
+## Inside a voice agent
+
+Muhawir turns a live interview into a scored report. The voice reply doesn't wait for the scorer.
+
+![Voice pipeline: RTC, VAD, speech to text, language model, and text to speech, with scoring on a separate branch](assets/signal-lab-pipeline.gif)
+
+<details>
+<summary>Unfold the pipeline</summary>
+
+1. **Audio in.** WebRTC carries two-way audio between the browser and the voice agent.
+2. **Detect turn.** Voice activity detection marks when the speaker stops, so the agent can take its turn.
+3. **Transcribe.** Groq Whisper turns the incoming speech into text.
+4. **Generate.** The conversation model uses the interview context to produce the next question.
+5. **Speak.** Cartesia streams synthesized speech back through the live audio connection.
+6. **Score.** A background scorer uses the transcript to build the report without delaying the live reply.
+
+</details>
+
+## From idea to code
 
 ### Muhawir
 
-**Real-time voice AI.** An adaptive voice interviewer that returns a scored report at the end of the call.
+**REAL-TIME VOICE**
 
-[Read the Muhawir source and architecture](https://github.com/Montaser778/muhawir)
+An adaptive voice interviewer with a scored report at the end of the call.
 
 <details>
-<summary>How the voice pipeline works</summary>
+<summary>Engineering notes</summary>
 
-- Pipecat and WebRTC handle the live call. Groq transcribes speech, an LLM generates the next question, and Cartesia speaks it.
-- The repository sets a response latency target of under 800 ms from silence to first audio. Scoring runs outside the live audio path.
-
-[Play the short voice pipeline animation](assets/muhawir-pipeline.gif)
-
-Diagram: WebRTC receives audio, Groq transcribes it, an LLM responds, and Cartesia synthesizes speech. Scoring runs separately.
+A WebRTC audio loop feeds the transcription, model and speech stages. Scoring runs separately from the live audio path.
 
 </details>
 
-### AI Engineering Portfolio
-
-**Full-stack development.** A bilingual English and Arabic portfolio with an AI chat widget and a FastAPI backend.
-
-[Open the live portfolio](https://eng7montaser.tech/) · [Browse the portfolio source code](https://github.com/Montaser778/ai-engineer-portfolio)
-
-<details>
-<summary>What powers the portfolio</summary>
-
-- The front end uses vanilla JavaScript and Three.js with no build step. It supports right-to-left layout.
-- The backend uses FastAPI, PostgreSQL and SQLAlchemy; a role-based dashboard manages site content.
-
-</details>
+[View Muhawir source](https://github.com/Montaser778/muhawir)
 
 ### Network Security ML
 
-**Applied machine learning.** A machine learning project for phishing detection.
+**APPLIED ML**
 
-[Browse the phishing detection repository](https://github.com/Montaser778/End-to-End-Network-Security-ML)
+An end-to-end phishing detection project, from data pipeline to API.
 
 <details>
-<summary>See the packaging and deployment setup</summary>
+<summary>Engineering notes</summary>
 
-- The repository documents a Docker and AWS ECR/EC2 setup.
+The repository lists scikit-learn, MLflow, MongoDB and FastAPI, and documents Docker and AWS ECR/EC2 setup.
 
 </details>
+
+[View Network Security ML source](https://github.com/Montaser778/End-to-End-Network-Security-ML)
+
+### AI Engineering Portfolio
+
+**FULL-STACK WEB**
+
+An English and Arabic portfolio with an AI chat widget and a FastAPI backend.
+
+<details>
+<summary>Engineering notes</summary>
+
+The front end uses vanilla JavaScript and Three.js; the backend uses PostgreSQL and SQLAlchemy.
+
+</details>
+
+[View AI Engineering Portfolio source](https://github.com/Montaser778/ai-engineer-portfolio)
 
 ### AI & Data Science
 
-**Experiments and notebooks.** A collection of data preprocessing, machine learning, and deep learning projects.
+**NOTEBOOKS**
 
-[Explore the AI and data science notebooks](https://github.com/Montaser778/AI_DS-Projects)
+A notebook collection for preprocessing, visualization, classification and regression.
 
 <details>
-<summary>See what the collection covers</summary>
+<summary>Engineering notes</summary>
 
-- The broader public notebook work includes sentiment analysis, image classification, and spam detection.
+Public experiments use Python, Jupyter, pandas, NumPy, scikit-learn, Matplotlib and Seaborn.
 
 </details>
 
-## Technical stack
+[View AI & Data Science source](https://github.com/Montaser778/AI_DS-Projects)
 
-- **AI/ML:** Python · LangGraph · scikit-learn
-- **Voice:** Pipecat · WebRTC · Groq · Cartesia
-- **Backend:** FastAPI · PostgreSQL · Docker
-- **Frontend:** JavaScript · Three.js · English and Arabic interfaces
+## Stack, with receipts
 
-## Current focus
+Languages, libraries and tools shown by public projects, manifests and notebooks.
 
-I’m building Muhawir and learning more about agent evaluation and LLM observability. I’m open to collaborating on open-source voice AI and agent projects.
+<details open>
+<summary>Languages & formats (9)</summary>
+
+`Python` · `JavaScript` · `PHP` · `SQL / PL/pgSQL` · `Shell` · `HTML` · `CSS` · `Blade templates` · `Jupyter Notebooks`
+
+[Portfolio](https://github.com/Montaser778/ai-engineer-portfolio) · [Course Registration](https://github.com/Montaser778/CourseRegistration) · [SQL dashboard](https://github.com/Montaser778/ptc-hybrid-dashboard) · [My-ChatGPT](https://github.com/Montaser778/My-ChatGPT) · [Notebooks](https://github.com/Montaser778/AI_DS-Projects)
+
+</details>
+
+<details>
+<summary>Voice & audio (12)</summary>
+
+`Pipecat` · `WebRTC` · `Groq` · `Cartesia` · `Whisper` · `Silero VAD` · `Daily` · `Pipecat Cloud` · `Librosa` · `SciPy` · `SoundFile` · `noisereduce`
+
+[Muhawir](https://github.com/Montaser778/muhawir) · [Audio Transcriber](https://github.com/Montaser778/ai-audio-transcriber)
+
+</details>
+
+<details>
+<summary>Machine learning & LLMs (14)</summary>
+
+`scikit-learn` · `PyTorch` · `TensorFlow / Keras` · `Hugging Face Transformers` · `Hugging Face Datasets` · `PEFT` · `TRL` · `Accelerate` · `OpenAI API` · `pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `NLTK`
+
+[LLM capstone](https://github.com/Montaser778/LLM) · [CNN experiments](https://github.com/Montaser778/CNN_CIFAR10) · [Data science notebooks](https://github.com/Montaser778/AI_DS-Projects) · [Spam detection](https://github.com/Montaser778/NaiveBayes_SpamDetection) · [Career Pulse Pro](https://github.com/Montaser778/career-pulse-pro)
+
+</details>
+
+<details>
+<summary>Frontend & apps (9)</summary>
+
+`Three.js` · `React` · `Vue` · `Inertia.js` · `Tailwind CSS` · `Bootstrap` · `Vite` · `Streamlit` · `Gradio`
+
+[Portfolio](https://github.com/Montaser778/ai-engineer-portfolio) · [Course Registration](https://github.com/Montaser778/CourseRegistration) · [LLM capstone](https://github.com/Montaser778/LLM) · [AI Mock Interview](https://github.com/Montaser778/ai-mock-interview)
+
+</details>
+
+<details>
+<summary>Backend, data & deploy (16)</summary>
+
+`FastAPI` · `Flask` · `Laravel` · `Pydantic` · `Uvicorn` · `SQLAlchemy` · `PostgreSQL` · `Neon` · `Supabase` · `MongoDB` · `Docker` · `MLflow` · `DagsHub` · `AWS ECR / EC2` · `Render` · `GitHub Pages`
+
+[Portfolio](https://github.com/Montaser778/ai-engineer-portfolio) · [SQL dashboard](https://github.com/Montaser778/ptc-hybrid-dashboard) · [Course Registration](https://github.com/Montaser778/CourseRegistration) · [Network Security ML](https://github.com/Montaser778/End-to-End-Network-Security-ML)
+
+</details>
 
 ## Contribution activity
 
-<p align="center">
-  <img src="assets/contribution-wave.gif" alt="Decorative animation of a green contribution-style grid with a slow light wave" width="100%" />
-</p>
+![Decorative green signal matrix, not contribution data](assets/signal-lab-matrix.gif)
 
-<sub>Decorative artwork. The live record of my work is GitHub's own contribution graph below.</sub>
+<sub>Signal artwork only. GitHub's real contribution graph stays separate and unchanged.</sub>
